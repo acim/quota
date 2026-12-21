@@ -2,7 +2,7 @@ module go.acim.net/quota
 
 go 1.26.6
 
-require github.com/valkey-io/valkey-go v1.0.80
+require github.com/valkey-io/valkey-go v1.0.81
 
 require (
 	github.com/onsi/gomega v1.45.0 // indirect
